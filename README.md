@@ -52,9 +52,9 @@ Key Learnings
 Author
 G.Sundari
 ## Dashboard Preview
-![Dashboard 1](<Screenshot 2026-12-25 225146.png>)
+![Sales Performance](<Screenshot 2026-12-26 130856.png>)
 
-![Dashboard 2](<Screenshot 2026-12-25 231701.png>)
+![Product Performance](<Screenshot 2026-12-26 133022.png>)
 
-![Dashboard 3](<Screenshot 2026-12-26 130856.png>)
+![Customer Region](<Screenshot 2026-12-26 133035.png>)
 
