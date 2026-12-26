@@ -52,3 +52,9 @@ Key Learnings
 Author
 G.Sundari
 ## Dashboard Preview
+![Dashboard 1](<Screenshot 2026-12-25 225146.png>)
+
+![Dashboard 2](<Screenshot 2026-12-25 231701.png>)
+
+![Dashboard 3](<Screenshot 2026-12-26 130856.png>)
+
